@@ -1,0 +1,45 @@
+  /* Call background */
+  [class*="callContainer"],
+  [class*="callContainer"] [class*="root"],
+  [class*="videoGrid"],
+  [class*="voiceCallWrapper"] {
+    background: #f2f3f5 !important;
+    background-color: #f2f3f5 !important;
+  }
+
+  /* Remove dark hover fade */
+  [class*="gradientTop"],
+  [class*="gradientBottom"],
+  [class*="gradientContainer"] {
+    background: none !important;
+    background-image: none !important;
+  }
+
+  /* Channel name in header */
+  /* White + difference blend: dark on light backgrounds, light on dark ones */
+  [class*="callContainer"] [class*="title"]:not([class*="overlayContainer"] *),
+  [class*="callContainer"] [class*="channelName"] {
+    color: #fff !important;
+    mix-blend-mode: difference;
+  }
+
+  /* Light icons and text on the dark name tags */
+  [class*="overlayContainer"] svg,
+  [class*="overlayContainer"] [class*="title"] {
+    color: #fff !important;
+  }
+
+  /* Header pills (e.g. ACTIVE) readable on the light background */
+  [class*="callContainer"] [class*="pill"],
+  [class*="callContainer"] [class*="badge"],
+  [class*="callContainer"] [class*="Pill"],
+  [class*="callContainer"] [class*="Badge"] {
+    background: rgba(0, 0, 0, 0.6) !important;
+    color: #fff !important;
+  }
+  [class*="callContainer"] [class*="pill"] *,
+  [class*="callContainer"] [class*="badge"] *,
+  [class*="callContainer"] [class*="Pill"] *,
+  [class*="callContainer"] [class*="Badge"] * {
+    color: #fff !important;
+  }
