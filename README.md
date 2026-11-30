@@ -13,6 +13,7 @@ view match the light theme.
 - No dark fade behind the call controls on hover
 - Channel name that stays readable on light backgrounds and on channels with a dark gradient
 - White mute and device icons on the name tags
+- Dark speaker and chat icons in the call header
 - Readable header pills (like ACTIVE)
 
 ## Install
