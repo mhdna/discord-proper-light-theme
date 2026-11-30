@@ -3,9 +3,13 @@
 Discord keeps voice and video calls black even in light mode. This QuickCSS makes the call
 view match the light theme.
 
-| Before | After |
-| --- | --- |
-| ![Before](screenshots/before.png) | ![After](screenshots/after.png) |
+### Before
+
+![Before](screenshots/before-light.png)
+
+### After
+
+![After](screenshots/after-light.png)
 
 ## What it changes
 
